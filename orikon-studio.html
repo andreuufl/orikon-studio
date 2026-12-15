@@ -331,6 +331,20 @@ h2{font-size:clamp(1.9rem,4.6vw,3.1rem)}
 .demo-note{color:var(--mut);font-size:.88rem;margin-top:1rem}
 @media(max-width:900px){.demo-grid{grid-template-columns:1fr}.demo-phone{max-width:430px;margin:0 auto;width:100%;transform:none}.demo-screen{min-height:520px}}
 @media(prefers-reduced-motion:reduce){.demo-msg{transition:none}.demo-bar i{transition:none}}
+
+/* Presupuesto: arreglo ancho completo (no heredar rejilla general de formularios) */
+#presupuesto .auto-grid{grid-template-columns:minmax(0,1.35fr) minmax(320px,.85fr);align-items:start}
+#presupuesto #budgetForm{display:block;width:100%;min-width:0;margin-top:0}
+#presupuesto #budgetForm>h3{width:100%}
+#presupuesto .auto-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.85rem 1rem;width:100%;min-width:0}
+#presupuesto .auto-form>label,#presupuesto .auto-form>fieldset{min-width:0}
+#presupuesto .auto-form fieldset,#presupuesto .auto-form .btn,#presupuesto .auto-form>p{grid-column:1/-1}
+#presupuesto .auto-form select,#presupuesto .auto-form input{min-width:0;max-width:100%}
+#presupuesto .auto-checks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem 1rem}
+#presupuesto .auto-card{padding:1.35rem}
+#presupuesto .auto-result{min-width:0}
+@media(max-width:980px){#presupuesto .auto-grid{grid-template-columns:1fr}#presupuesto .auto-result{position:static}}
+@media(max-width:620px){#presupuesto .auto-form,#presupuesto .auto-checks{grid-template-columns:1fr}#presupuesto .auto-card{padding:1.15rem}}
 </style>
 <noscript><style>.reveal{opacity:1!important;transform:none!important}.menu{display:none!important}</style></noscript>
 </head>
